@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.Bubble.text {
+  line-height: 1.2;
+}
