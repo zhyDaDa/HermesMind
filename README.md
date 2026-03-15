@@ -4,8 +4,20 @@
   <img src="HermesMind-logo.png" alt="Logo" width="60%">
 </div>
 
+![GitHub stars](https://img.shields.io/github/stars/zhyDaDa/HermesMind)
+![GitHub forks](https://img.shields.io/github/forks/zhyDaDa/HermesMind)
+![GitHub issues](https://img.shields.io/github/issues/zhyDaDa/HermesMind)
+![GitHub last commit](https://img.shields.io/github/last-commit/zhyDaDa/HermesMind)
+![GitHub repo size](https://img.shields.io/github/repo-size/zhyDaDa/HermesMind)
+
 本项目是一个个人 AI 助理系统，搭载了聊天、记忆、工具调用等能力，目前支持微信和 QQ 机器人接入。
 本项目包含后端（FastAPI + MySQL）与前端（React + TS + Vite），并提供 Docker 一键运行。
+
+相较于OpenClaw, 解决了三大痛点:
+
+1️⃣ AI 主动发起对话
+2️⃣ Human-in-the-loop 控制
+3️⃣ 敏感信息本地化
 
 **写在前面的话都给我带着脑子听好了!!!**  
 
